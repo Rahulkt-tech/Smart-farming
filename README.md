@@ -1,3 +1,5 @@
+![Cisco](https://img.shields.io/badge/Simulated%20In-Cisco%20Packet%20Tracer-blue?style=for-the-badge&logo=cisco&logoColor=white)
+
 # Smart IoT Eco-Garden Automation Hub
 
 An intelligent, single-MCU smart farming simulation designed in Cisco Packet Tracer. The system utilizes predictive weather algorithms and physical sensory feedback to optimize water consumption for multi-crop environments.
